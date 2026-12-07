@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Edwin Lead Co. | Lead generation and outreach for your business</title>
-<meta name="description" content="Edwin Lead Co. finds potential customers for your business, reaches out to them, and delivers interested prospects into your sales pipeline.">
+<title>Edwin Lead Co. | Leads & Professional Websites</title>
+<meta name="description" content="Edwin Lead Co. finds potential customers for your business and builds professional websites with domain registration. Choose one service or both.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A6C8B'/%3E%3Crect x='5' y='15' width='22' height='3' rx='1.5' fill='white' opacity='.55'/%3E%3Ccircle cx='23' cy='16.5' r='5' fill='%23F0A81F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -37,159 +37,162 @@
     background-image:radial-gradient(var(--line) 1.4px,transparent 1.4px);background-size:26px 26px;
     -webkit-mask-image:linear-gradient(to bottom,#000 0%,transparent 100%);
     mask-image:linear-gradient(to bottom,#000 0%,transparent 100%)}
-  nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-size:16px}
-  nav a:hover{color:var(--ink)}
 
-  .hero{padding:84px 0 64px}
-  h1{font-size:clamp(38px,6.4vw,72px);line-height:1.04;letter-spacing:-.03em;
-     font-weight:800;margin:0 0 22px;max-width:15ch}
-  .lead{font-size:clamp(19px,2.2vw,22px);color:var(--muted);max-width:56ch;margin:0 0 32px}
-  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);
-    padding:15px 28px;border-radius:6px;font-weight:600;text-decoration:none;font-size:17px}
-  .btn:hover{filter:brightness(1.1)}
-  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-left:10px}
+  .hero{padding:72px 0 56px}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.1rem);line-height:1.15;letter-spacing:-.03em;margin:0 0 18px;font-weight:800}
+  .hero p.lead{font-size:1.2rem;color:var(--muted);max-width:620px;margin:0 0 32px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:10px;
+    background:var(--accent);color:var(--accent-ink);font-weight:600;text-decoration:none;border:none;cursor:pointer;
+    font-size:1rem;transition:transform .15s ease,opacity .15s}
+  .btn:hover{transform:translateY(-1px);opacity:.92}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--muted)}
 
-  /* The one memorable element: a pipeline that a lead travels along */
-  .pipeline{margin-top:64px;position:relative;padding:26px 0 0}
-  .track{position:relative;height:6px;background:var(--line);border-radius:3px}
-  .track::after{content:"";position:absolute;left:0;top:0;height:100%;width:100%;
-    background:linear-gradient(90deg,var(--accent),var(--accent));border-radius:3px;
-    transform-origin:left;transform:scaleX(0);animation:fill 2.6s .4s ease-out forwards}
-  .dot{position:absolute;top:-7px;left:0;width:20px;height:20px;border-radius:50%;
-    background:var(--signal);border:3px solid var(--bg);animation:travel 2.6s .4s ease-out forwards}
-  @keyframes fill{to{transform:scaleX(1)}}
-  @keyframes travel{to{left:calc(100% - 20px)}}
-  .stages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
-  .stages div:nth-child(2){text-align:center}
-  .stages div:nth-child(3){text-align:right}
-  .stages b{display:block;font-size:19px}
-  .stages span{color:var(--muted);font-size:15px}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+  .pill{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.95rem;color:var(--muted)}
 
-  section{padding:72px 0;border-top:1px solid var(--line)}
-  h2{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.02em;margin:0 0 34px;font-weight:800;max-width:20ch}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.7rem;letter-spacing:-.02em;margin:0 0 28px;font-weight:800}
+  h3{font-size:1.2rem;margin:0 0 10px;font-weight:700}
 
-  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-  .services h3{font-size:21px;margin:0 0 8px}
-  .services p{margin:0;color:var(--muted);font-size:17px}
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media (max-width:720px){.services{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
+  .card p{margin:0;color:var(--muted)}
+  .card ul{margin:16px 0 0;padding-left:18px;color:var(--muted)}
+  .card li{margin-bottom:6px}
 
-  ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;max-width:700px}
-  ol.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:6px 14px;
-    padding:20px 0;border-bottom:1px solid var(--line)}
-  ol.steps li::before{content:counter(s);font-weight:800;font-size:30px;color:var(--accent);line-height:1.1}
-  ol.steps strong{font-size:20px}
-  ol.steps p{grid-column:2;margin:0;color:var(--muted);font-size:17px}
+  .steps{display:grid;gap:20px}
+  .step{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}
+  .num{width:40px;height:40px;border-radius:10px;background:var(--accent);color:var(--accent-ink);
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem}
 
-  .fit{columns:2;column-gap:48px;max-width:760px;padding:0;margin:0;list-style:none}
-  .fit li{padding:8px 0;break-inside:avoid;border-bottom:1px solid var(--line)}
+  .who ul{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;list-style:none;padding:0;margin:0}
+  @media (max-width:560px){.who ul{grid-template-columns:1fr}}
+  .who li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted)}
 
-  .cta{background:var(--ink);color:var(--bg);border-radius:10px;padding:56px 40px;margin:0 0 72px}
-  .cta h2{margin-bottom:14px;color:var(--bg)}
-  .cta p{margin:0 0 28px;max-width:52ch;opacity:.85}
-  .cta .btn{background:var(--signal);color:#10202E}
-  .cta .btn.ghost{background:transparent;color:var(--bg);border-color:rgba(255,255,255,.4)}
-
-  .faq{max-width:760px}
-  .faq details{border-bottom:1px solid var(--line);padding:6px 0}
-  .faq summary{cursor:pointer;font-weight:600;font-size:19px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  .faq details{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:12px;padding:4px 18px}
+  .faq summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none}
   .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";color:var(--accent);font-size:24px;line-height:1}
-  .faq details[open] summary::after{content:"\2212"}
-  .faq p{margin:0 0 16px;color:var(--muted);font-size:17px;max-width:62ch}
+  .faq p{margin:0 0 16px;color:var(--muted)}
 
-  footer{padding:30px 0 44px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+  .cta{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:40px;text-align:center}
+  .cta h2{margin-bottom:12px}
+  .cta p{color:var(--muted);max-width:520px;margin:0 auto 28px}
 
-  @media (max-width:760px){
-    .services{grid-template-columns:1fr;gap:28px}
-    .fit{columns:1}
-    nav a{margin-left:14px}
-    .btn.ghost{margin:12px 0 0}
-    .cta{padding:40px 24px}
-  }
-  @media (prefers-reduced-motion: reduce){
-    .track::after{animation:none;transform:scaleX(1)}
-    .dot{animation:none;left:calc(100% - 20px)}
-    html{scroll-behavior:auto}
-  }
+  footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
 </style>
 </head>
 <body>
-
 <header>
   <div class="wrap">
     <a class="brand" href="#top">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--accent)"/><rect x="5" y="15" width="22" height="3" rx="1.5" fill="#fff" opacity=".55"/><circle cx="23" cy="16.5" r="5" fill="#F0A81F"/></svg>
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="7" fill="#0A6C8B"/>
+        <rect x="5" y="15" width="22" height="3" rx="1.5" fill="white" opacity=".55"/>
+        <circle cx="23" cy="16.5" r="5" fill="#F0A81F"/>
+      </svg>
       Edwin Lead Co.
     </a>
-    <nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#process">Process</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
-    </nav>
   </div>
 </header>
 
 <main id="top">
-  <div class="wrap">
-    <div class="hero">
-      <h1>We find your next customers.</h1>
-      <p class="lead">Edwin Lead Co. researches potential customers for your business, reaches out to them, and hands you the interested ones, ready to talk.</p>
-      <a class="btn" href="#contact">Get in touch</a>
-      <a class="btn ghost" href="#process">See how it works</a>
-
-      <div class="pipeline" aria-label="A lead moving from found, to interested, to your pipeline">
-        <div class="track"><div class="dot"></div></div>
-        <div class="stages">
-          <div><b>Lead</b><span>Someone who could buy</span></div>
-          <div><b>Prospect</b><span>Someone who replied</span></div>
-          <div><b>Your pipeline</b><span>Ready for your sales call</span></div>
-        </div>
+  <section class="hero" style="border-top:none;padding-top:72px">
+    <div class="wrap">
+      <h1>We find your next customers<br>and build the website that converts them.</h1>
+      <p class="lead">Lead generation & outreach, professional websites with domain registration, or both. You choose what you need.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="#services">See services</a>
+      </div>
+      <div class="pills">
+        <span class="pill">Lead generation</span>
+        <span class="pill">Outreach</span>
+        <span class="pill">Professional websites</span>
+        <span class="pill">Domain registration</span>
       </div>
     </div>
-  </div>
+  </section>
 
   <section id="services">
     <div class="wrap">
-      <h2>What we do for you</h2>
+      <h2>What we offer</h2>
       <div class="services">
-        <div>
-          <h3>Find the right people</h3>
-          <p>We build a list of businesses and decision-makers that match the customers you want, so you stop guessing who to contact.</p>
+        <div class="card">
+          <h3>Lead Generation & Outreach</h3>
+          <p>We research potential customers that match who you want to reach, contact them with clear personal messages, and hand you the interested ones ready to talk.</p>
+          <ul>
+            <li>Targeted list building</li>
+            <li>Email, social & phone outreach</li>
+            <li>Follow-ups included</li>
+            <li>Warm prospects + conversation notes</li>
+          </ul>
         </div>
-        <div>
-          <h3>Start the conversation</h3>
-          <p>We reach out by email, social media and phone with clear, personal messages, and follow up so good leads don't go quiet.</p>
-        </div>
-        <div>
-          <h3>Fill your pipeline</h3>
-          <p>People who show interest are passed to you with their details and conversation notes, ready to book a meeting.</p>
+        <div class="card">
+          <h3>Professional Websites</h3>
+          <p>Clean, modern websites that make your business look credible. We also register the domain name so everything is set up properly under your brand.</p>
+          <ul>
+            <li>Professional design</li>
+            <li>Domain name registration</li>
+            <li>Mobile-friendly & fast</li>
+            <li>Ready to receive the leads we send you</li>
+          </ul>
         </div>
       </div>
+      <p style="margin-top:28px;color:var(--muted)">You can take either service on its own, or both together. Many clients start with one and add the other later.</p>
     </div>
   </section>
 
   <section id="process">
     <div class="wrap">
       <h2>How working together goes</h2>
-      <ol class="steps">
-        <li><strong>Free intro by email</strong><p>You tell us what you sell and who you want to reach. We tell you honestly whether we can help.</p></li>
-        <li><strong>We build your target list</strong><p>We agree on the type of customer, location and job titles, then research matching leads.</p></li>
-        <li><strong>We reach out</strong><p>We contact them with messages written for your offer, and follow up.</p></li>
-        <li><strong>You get interested prospects</strong><p>Replies and booked calls go straight to you, with notes on each conversation.</p></li>
-      </ol>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <h3>Free intro by email</h3>
+            <p style="margin:0;color:var(--muted)">Tell us what you sell and what you need (leads, a website, or both). We’ll reply honestly with whether we can help and what it would look like.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <h3>We agree on the plan</h3>
+            <p style="margin:0;color:var(--muted)">For leads we lock in your ideal customer. For websites we agree on the look, pages, and domain. Clear scope before anything starts.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <h3>We get to work</h3>
+            <p style="margin:0;color:var(--muted)">Outreach runs with follow-ups. Websites get designed, built, and connected to your domain. You stay in the loop.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <div>
+            <h3>You get results</h3>
+            <p style="margin:0;color:var(--muted)">Interested prospects land in your inbox with notes, or your new site goes live under your own domain. Ready for business.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section id="fit">
+  <section class="who">
     <div class="wrap">
       <h2>Who this is for</h2>
-      <ul class="fit">
+      <ul>
         <li>Small and growing businesses</li>
         <li>Agencies and consultants</li>
         <li>Service providers</li>
         <li>Software and online businesses</li>
         <li>Anyone looking for more customers</li>
-        <li>Owners who'd rather sell than prospect</li>
+        <li>Owners who need a proper website</li>
+        <li>People who’d rather sell than prospect</li>
+        <li>Businesses that want both leads and a site</li>
       </ul>
     </div>
   </section>
@@ -198,16 +201,30 @@
     <div class="wrap">
       <h2>Common questions</h2>
       <div class="faq">
-        <details><summary>What do you need from me?</summary>
-          <p>Just answer three questions in an email: What do you sell? Who is your ideal customer? What should a new customer do first, such as reply, book a meeting or request a quote? We'll review your answers and reply with how we can help.</p></details>
-        <details><summary>How soon will I see replies?</summary>
-          <p>It depends on your offer and your audience. Outreach usually takes a little time to build momentum, and we'll tell you honestly what to expect once we know your market.</p></details>
-        <details><summary>Do you guarantee sales?</summary>
-          <p>No. We find and warm up potential customers and hand them to you. Closing the sale is still your part, and we can't promise results that depend on your pricing or product.</p></details>
-        <details><summary>How do we communicate?</summary>
-          <p>By email. Send us a message and we'll reply with questions and a plan.</p></details>
-        <details><summary>How much does it cost?</summary>
-          <p>It depends on how many leads you want and how much follow-up is involved. Email us and we'll send a clear quote.</p></details>
+        <details>
+          <summary>Can I get just leads or just a website?</summary>
+          <p>Yes. You can take either service on its own, or both together. It’s completely up to what you need right now.</p>
+        </details>
+        <details>
+          <summary>What do you need from me?</summary>
+          <p>Just a short email answering: What do you sell? Who is your ideal customer? Do you need leads, a website, or both? We’ll review and reply with a clear plan.</p>
+        </details>
+        <details>
+          <summary>How soon will I see results?</summary>
+          <p>It depends on the service. Outreach usually takes a little time to build momentum. Websites are typically ready faster once we agree on the details. We’ll give you realistic timelines once we know your situation.</p>
+        </details>
+        <details>
+          <summary>Do you guarantee sales?</summary>
+          <p>No. We find and warm up potential customers and hand them to you. Closing the sale is still your part. We also can’t promise results that depend on your pricing or product.</p>
+        </details>
+        <details>
+          <summary>How do we communicate?</summary>
+          <p>By email. Send us a message and we’ll reply with questions and a plan.</p>
+        </details>
+        <details>
+          <summary>How much does it cost?</summary>
+          <p>It depends on the service and scope. Email us and we’ll send a clear quote with no surprises.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -215,17 +232,17 @@
   <section id="contact" style="border-top:none;padding-top:0">
     <div class="wrap">
       <div class="cta">
-        <h2>Ready for more conversations with buyers?</h2>
-        <p>Send us a short email about your business and who you want to reach. We'll reply with what we'd do.</p>
+        <h2>Ready to get more customers or a better website?</h2>
+        <p>Send us a short email about your business and what you need. We’ll reply with how we can help.</p>
         <a class="btn" href="mailto:edwin.chalatsi@gmail.com?subject=Enquiry%20for%20Edwin%20Lead%20Co.">Email Edwin Lead Co.</a>
-        <a class="btn ghost" href="mailto:edwin.chalatsi@gmail.com">edwin.chalatsi@gmail.com</a>
+        <a class="btn ghost" href="mailto:edwin.chalatsi@gmail.com" style="margin-left:10px">edwin.chalatsi@gmail.com</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">&copy; <span id="y">2026</span> Edwin Lead Co. Lead generation and outreach.</div>
+  <div class="wrap">© <span id="y">2026</span> Edwin Lead Co. Lead generation, outreach & professional websites.</div>
 </footer>
 <script>document.getElementById("y").textContent=new Date().getFullYear();</script>
 </body>
